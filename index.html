@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Necro's projects</title>
+<meta name="claude:search" content="A hub page for Necro's games, tools and maps for the game Savage DRX. Equal square cover cards on black, four to a row, like a game launcher: open the Map Maker, play Lost in Savage, get the Server Activity extension or read the mapping guide. Savage Props is a walkable 3D gallery. Savage Siege is marked coming soon. Also: project portfolio, link hub, game library.">
+<meta name="description" content="Games, tools and maps by Necro for Savage DRX.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-display:swap;font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:"Cinzel";src:url(fonts/cinzel.woff2) format("woff2");font-display:swap;font-weight:400 900}
+@font-face{font-family:"Lilita One";src:url(fonts/lilita-one.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;color:#fff;color-scheme:dark;font:500 16px/1.5 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{max-width:1720px;margin:auto;padding-inline:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-block:26px 22px}
+h1{margin:0;font-size:38px;line-height:1;font-weight:850;font-stretch:120%;letter-spacing:-.02em}
+header p{margin:0;flex:1 1 260px;color:#b9bcc2;text-wrap:balance}
+nav{display:flex;gap:8px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:#1b1c1f;text-decoration:none;font-weight:600}
+nav a:hover{background:#2c2e33}
+</style>
+<header class="in">
+  <h1>Necro</h1>
+  <p>Games, tools and maps for Savage DRX.</p>
+  <nav><a href="https://savagedrx.com">Get Savage DRX</a><a href="https://linktr.ee/SavageDRX">Socials</a></nav>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:24px;padding-bottom:44px}
+.card{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1;border-radius:20px;border:3px solid var(--b);background:#111;container-type:inline-size;display:flex;transition:transform .25s,box-shadow .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 10px 34px -6px var(--b)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.04)}
+.face{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:5.5cqi 4cqi 5cqi;position:relative}
+.face::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.45) 18%,transparent 36%,transparent 56%,rgba(0,0,0,.72) 76%,rgba(0,0,0,.86))}
+h2{margin:0;font-size:13cqi;line-height:.98;white-space:nowrap;text-shadow:0 2px 0 rgba(0,0,0,.75),0 3px 14px rgba(0,0,0,.8)}
+h2 small{display:block;font-size:.42em;line-height:1.3;letter-spacing:.05em}
+.face p{margin:auto 0 3.2cqi;font-size:clamp(15px,4.3cqi,17px);line-height:1.3;font-weight:650;text-shadow:0 1px 3px #000,0 1px 10px #000}
+.go{display:flex;gap:8px;width:66cqi}
+.go a,.go span{flex:1;display:flex;align-items:center;justify-content:center;min-height:max(46px,13cqi);border-radius:11px;font-weight:800;font-size:clamp(17px,5cqi,20px);text-decoration:none}
+.go a{background:var(--b);color:#141210;box-shadow:inset 0 -4px 0 rgba(0,0,0,.28),0 4px 14px rgba(0,0,0,.5);position:relative;z-index:1}
+.go a:hover{filter:brightness(1.12)}
+.go a.alt{flex:.55;background:#14110d;color:#fff;box-shadow:inset 0 0 0 2px var(--b);z-index:2}
+.go span{color:#e9e9ea;background:rgba(8,8,9,.72);box-shadow:inset 0 0 0 2px rgba(255,255,255,.3);font-weight:650}
+.go a.all{position:static}
+.all::after{content:"";position:absolute;inset:0}
+
+@media (min-width:1260px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.carved h2{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:800}
+.map{--b:#e0a63c}.map h2{color:#ffd684;font-size:12.4cqi}
+.lost{--b:#f08a35}.lost h2{color:#ff9a45;letter-spacing:.07em;text-transform:uppercase;font-size:13.6cqi}
+.lost h2 small{letter-spacing:.22em}
+.act{--b:#9cc266}.act h2{color:#ead9a4;font-size:10.6cqi}
+.guide{--b:#e6d3a6}.guide h2{color:#f6e9cc;font-size:10.8cqi}
+.siege{--b:#e2552f}.siege h2{color:#ffc46b;text-transform:uppercase;font-size:11.2cqi}
+.props{--b:#a86be0}.props h2{font-family:"Lilita One",Archivo,sans-serif;font-weight:400;font-size:14.6cqi;color:#fff3d6}
+</style>
+<main class="in">
+
+  <article class="card carved lost">
+    <img src="art/lost-in-savage.webp" alt="" width="840" height="840">
+    <div class="face"><h2 aria-label="Lost in Savage"><small>Lost in</small>SΛVΛGE</h2><p>Name the map, then pin your spot.</p>
+    <div class="go"><a class="all" href="https://savagedrx.github.io/lost-in-savage/" aria-label="Play Lost in Savage">Play</a></div></div>
+  </article>
+
+  <article class="card carved act">
+    <img src="art/server-activity.webp" alt="" width="840" height="840">
+    <div class="face"><h2>Server Activity</h2><p>See who's playing, live.</p>
+    <div class="go"><a href="https://chromewebstore.google.com/detail/savage-drx-server-activit/egamiohhagnobbapfommmgkjofhbjmoj" aria-label="Get Server Activity for Chrome">Chrome</a><a href="https://addons.mozilla.org/en-GB/firefox/addon/savage-drx-server-activity/" aria-label="Get Server Activity for Firefox">Firefox</a></div></div>
+  </article>
+
+  <article class="card carved map">
+    <img src="art/mapmaker.webp" alt="" width="840" height="840">
+    <div class="face"><h2><small>Savage DRX Online</small>Map Maker</h2><p>Make maps in your browser. In beta.</p>
+    <div class="go"><a class="all" href="https://savagedrx.github.io/savage-minimap-maker/" aria-label="Open the Map Maker">Open</a></div></div>
+  </article>
+
+  <article class="card carved guide">
+    <img src="art/mapping-guide.webp" alt="" width="840" height="840">
+    <div class="face"><h2>Mapping Guide</h2><p>Build your own map, step by step.</p>
+    <div class="go"><a class="all" href="https://savagedrx.github.io/Savage-DRX-Mapping-Guide/" aria-label="Read the Mapping Guide">Read</a><a class="alt" href="https://savagedrx.github.io/Savage-DRX-Mapping-Guide/savage-drx-mapping-guide.pdf" aria-label="Mapping Guide as a PDF">PDF</a></div></div>
+  </article>
+
+  <!-- To launch a coming-soon project, swap its span for <a class="all" href="LINK">Play</a> -->
+  <article class="card props">
+    <img src="art/savage-props.webp" alt="" width="840" height="840">
+    <div class="face"><h2>Savage Props</h2><p>Walk round every prop in your browser.</p>
+    <div class="go"><a class="all" href="https://claude.ai/artifact/A1VvDYefxetiNLcMANmagD" aria-label="Play Savage Props">Play</a></div></div>
+  </article>
+
+  <article class="card carved siege">
+    <img src="art/savage-siege.webp" alt="" width="840" height="840">
+    <div class="face"><h2>Savage Siege</h2><p>Tower defence across 50 maps.</p>
+    <div class="go"><span>Coming soon</span></div></div>
+  </article>
+
+</main>
+
+<style>
+footer{border-top:1px solid #26272b;padding-block:22px 34px;color:#a4a7ae;font-size:15px}
+footer p{margin:0;text-align:center;text-wrap:balance}
+</style>
+<footer><p class="in">Community projects by Necro. Plenty of this is still being built, so expect the odd bug.</p></footer>
+</body>
+</html>
